@@ -1,0 +1,242 @@
+/* ===============================
+   LOGIN PAGE
+================================ */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#0066ff,#00c6ff);
+
+    overflow:hidden;
+
+}
+
+/* Background Circles */
+
+body::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:300px;
+
+    height:300px;
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:50%;
+
+    top:-100px;
+
+    left:-100px;
+
+}
+
+body::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:250px;
+
+    height:250px;
+
+    background:rgba(255,255,255,.12);
+
+    border-radius:50%;
+
+    bottom:-80px;
+
+    right:-80px;
+
+}
+
+/* Login Box */
+
+.login-box{
+
+    position:relative;
+
+    width:420px;
+
+    padding:40px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+    text-align:center;
+
+}
+
+.login-box h1{
+
+    color:white;
+
+    margin-bottom:30px;
+
+    font-size:34px;
+
+}
+
+/* Inputs */
+
+.login-box input,
+
+.login-box select{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:16px;
+
+}
+
+/* Remember */
+
+.remember{
+
+    display:flex;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+.remember input{
+
+    width:auto;
+
+    margin-right:10px;
+
+}
+
+.remember label{
+
+    color:white;
+
+}
+
+/* Buttons */
+
+.login-box button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:white;
+
+    color:#007BFF;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.login-box button:hover{
+
+    transform:translateY(-4px);
+
+    background:#f2f2f2;
+
+}
+
+/* Links */
+
+#loginSwitch,
+
+#backLogin{
+
+    margin-top:20px;
+
+    color:white;
+
+}
+
+#loginSwitch a,
+
+#backLogin a{
+
+    color:yellow;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+#loginSwitch a:hover,
+
+#backLogin a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* Register Form */
+
+#registerForm{
+
+    display:none;
+
+}
+
+/* Responsive */
+
+@media(max-width:500px){
+
+.login-box{
+
+width:90%;
+
+padding:30px 20px;
+
+}
+
+.login-box h1{
+
+font-size:28px;
+
+}
+
+}
