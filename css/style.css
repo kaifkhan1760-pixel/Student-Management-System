@@ -1,0 +1,1176 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+nav{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    background:linear-gradient(90deg,#0066ff,#00b4ff);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 60px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    color:white;
+
+}
+
+nav ul{
+
+    list-style:none;
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+nav ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:yellow;
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    position: relative;
+    height:75vh;
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+               url("https://news.belmont.edu/wp-content/uploads/2019/07/The-Lawn.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+.hero-content{
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.hero-buttons{
+    margin-top:30px;
+}
+
+.btn-primary,
+.btn-secondary{
+    display:inline-block;
+    padding:14px 30px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    margin:0 10px;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:#0d6efd;
+    color:#fff;
+    padding:16px 38px;
+    border-radius:50px;
+    box-shadow:0 10px 25px rgba(13,110,253,.35);
+}
+
+.btn-primary:hover{
+    transform:translateY(-5px);
+}
+
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+    border-radius:50px;
+    padding:16px 38px;
+}
+
+.btn-secondary:hover{
+    background:white;
+    color:#0d6efd;
+}
+
+.hero h1{
+    font-size:58px;
+    max-width: 900px;
+    line-height:1.2;
+    margin: auto;
+}
+
+.hero h1 span{
+    color:#00d4ff;
+}
+
+.hero p{
+
+    font-size:22px;
+    max-width: 850px;
+    margin: 25px auto 40px;
+    color: #f5f5f5;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    background:#007BFF;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+    font-size:18px;
+
+}
+
+.btn:hover{
+
+    background:#0056b3;
+
+    transform:translateY(-5px);
+
+}
+
+/* ===========================
+   STATISTICS
+=========================== */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:30px;
+
+    padding:70px 8%;
+
+}
+
+.stat-box{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+}
+
+.stat-box:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.stat-box h1{
+
+    font-size:48px;
+
+    color:#007BFF;
+
+}
+
+.stat-box p{
+
+    margin-top:10px;
+
+    font-size:20px;
+
+}
+
+/* ===========================
+   FEATURES
+=========================== */
+
+.features{
+
+    padding:80px 8%;
+
+    text-align:center;
+
+}
+
+.features h2{
+
+    font-size:38px;
+
+    color:#007BFF;
+
+    margin-bottom:50px;
+
+}
+
+.feature-box{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+}
+
+.card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card h3{
+
+    color:#007BFF;
+
+    margin-bottom:15px;
+
+    font-size:24px;
+
+}
+
+/* ===========================
+   COURSES
+=========================== */
+
+.courses-home{
+
+    padding:80px 8%;
+
+    background:#eef6ff;
+
+    text-align:center;
+
+}
+
+.courses-home h2{
+
+    color:#007BFF;
+
+    font-size:38px;
+
+    margin-bottom:50px;
+
+}
+
+.course-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+.course-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.course-card:hover{
+
+    transform:scale(1.05);
+
+}
+
+.course-card h3{
+
+    color:#007BFF;
+
+    margin-bottom:15px;
+
+}
+
+/* ===========================
+   TESTIMONIALS
+=========================== */
+
+.testimonial{
+
+    padding:80px 8%;
+
+    text-align:center;
+
+}
+
+.testimonial h2{
+
+    color:#007BFF;
+
+    margin-bottom:50px;
+
+    font-size:38px;
+
+}
+
+.review-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+.review{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+}
+
+.review p{
+
+    margin:20px 0;
+
+}
+
+/* ===========================
+   CTA
+=========================== */
+
+.cta{
+
+    background:linear-gradient(90deg,#007BFF,#00b4ff);
+
+    color:white;
+
+    text-align:center;
+
+    padding:80px 20px;
+
+}
+
+.cta h2{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.cta p{
+
+    font-size:20px;
+
+    margin-bottom:30px;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    background:#111827;
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px 20px;
+
+}
+
+footer h3{
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    margin:8px 0;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+nav{
+
+flex-direction:column;
+
+padding:20px;
+
+}
+
+nav ul{
+
+flex-direction:column;
+
+text-align:center;
+
+gap:15px;
+
+margin-top:15px;
+
+}
+
+.hero h1{
+
+font-size:38px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.btn{
+
+display:block;
+
+margin:10px auto;
+
+width:220px;
+
+}
+
+}
+
+Done next /* =====================================
+   ABOUT PAGE
+===================================== */
+
+.about{
+
+    padding:80px 10%;
+
+    background:#ffffff;
+
+}
+
+.about h1{
+
+    text-align:center;
+
+    color:#007BFF;
+
+    font-size:42px;
+
+    margin-bottom:30px;
+
+}
+
+.about p{
+
+    font-size:18px;
+
+    text-align:center;
+
+    line-height:1.8;
+
+    color:#555;
+
+}
+
+.mission{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+
+    margin-top:50px;
+
+}
+
+.mission .card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.mission .card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.mission h2{
+
+    color:#007BFF;
+
+    margin-bottom:15px;
+
+}
+
+
+/* =====================================
+   COURSES PAGE
+===================================== */
+
+.courses{
+
+    padding:80px 10%;
+
+    text-align:center;
+
+    background:#f8fbff;
+
+}
+
+.courses h1{
+
+    font-size:42px;
+
+    color:#007BFF;
+
+    margin-bottom:50px;
+
+}
+
+.course-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+}
+
+.course-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.course-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.course-card h2{
+
+    color:#007BFF;
+
+    margin-bottom:15px;
+
+}
+
+.course-card p{
+
+    color:#555;
+
+    margin-bottom:15px;
+
+}
+
+.course-card button{
+
+    background:#007BFF;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 25px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.course-card button:hover{
+
+    background:#0056b3;
+
+}
+
+
+/* =====================================
+   FACULTY PAGE
+===================================== */
+
+.faculty{
+
+    padding:80px 10%;
+
+    text-align:center;
+
+}
+
+.faculty h1{
+
+    color:#007BFF;
+
+    font-size:42px;
+
+    margin-bottom:50px;
+
+}
+
+.faculty-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.faculty-card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.faculty-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.faculty-card img{
+
+    width:150px;
+
+    height:150px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    margin-bottom:20px;
+
+    border:5px solid #007BFF;
+
+}
+
+.faculty-card h2{
+
+    color:#007BFF;
+
+}
+
+.faculty-card h4{
+
+    color:#666;
+
+    margin:10px 0;
+
+}
+
+
+/* =====================================
+   GALLERY PAGE
+===================================== */
+
+.gallery{
+
+    padding:80px 10%;
+
+    text-align:center;
+
+}
+
+.gallery h1{
+
+    color:#007BFF;
+
+    font-size:42px;
+
+    margin-bottom:50px;
+
+}
+
+.gallery-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:25px;
+
+}
+
+.gallery-container img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.gallery-container img:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+
+/* =====================================
+   CONTACT PAGE
+===================================== */
+
+.contact{
+
+    padding:80px 10%;
+
+}
+
+.contact h1{
+
+    text-align:center;
+
+    color:#007BFF;
+
+    font-size:42px;
+
+    margin-bottom:50px;
+
+}
+
+.contact-container{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+}
+
+.contact-info{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+
+}
+
+.contact-info h2{
+
+    color:#007BFF;
+
+    margin-bottom:20px;
+
+}
+
+.contact-info p{
+
+    margin-bottom:15px;
+
+    font-size:17px;
+
+}
+
+.contact-form{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+
+}
+
+.contact-form input,
+
+.contact-form textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+.contact-form textarea{
+
+    resize:none;
+
+    height:150px;
+
+}
+
+.contact-form button{
+
+    width:100%;
+
+    padding:15px;
+
+    background:#007BFF;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.contact-form button:hover{
+
+    background:#0056b3;
+
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media(max-width:768px){
+
+.contact-container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+.why-us{
+    padding:90px 10%;
+    text-align:center;
+    background:#f8fbff;
+}
+
+.why-us h2{
+    font-size:42px;
+    color:#007BFF;
+    margin-bottom:15px;
+}
+
+.section-subtitle{
+    color:#666;
+    font-size:18px;
+    margin-bottom:50px;
+}
+
+.why-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.why-card{
+    background:white;
+    padding:35px 25px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.why-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,123,255,.2);
+}
+
+.why-card .icon{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.why-card h3{
+    color:#007BFF;
+    margin-bottom:15px;
+}
+
+.why-card p{
+    color:#555;
+    line-height:1.7;
+}
+.stats-section{
+    padding:90px 10%;
+    background:linear-gradient(135deg,#007BFF,#00C6FF);
+    text-align:center;
+    color:white;
+}
+
+.stats-section h2{
+    font-size:42px;
+    margin-bottom:50px;
+}
+
+.stats-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+}
+
+.stat-card{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(8px);
+    padding:35px;
+    border-radius:18px;
+    transition:.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-10px) scale(1.03);
+    background:rgba(255,255,255,.25);
+}
+
+.stat-card h1{
+    font-size:50px;
+    margin-bottom:15px;
+    color:#FFD700;
+}
+
+.stat-card p{
+    font-size:18px;
+}
+.about-hero{
+    height:380px;
+    background:
+        linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+        url("https://hips.hearstapps.com/hmg-prod/images/berry-college-historic-campus-at-twilight-royalty-free-image-1652127954.jpg?crop=1.00xw:0.752xh;0.00160xw,0.120xh&resize=1200:*") center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.about-hero h1{
+    font-size:55px;
+}
+
+.about-hero p{
+    font-size:22px;
+    margin-top:15px;
+}
+.course-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.course-card{
+    width:320px;
+    background:#fff;
+    border-radius:18px;
+    padding:30px 25px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.12);
+    transition:all .4s ease;
+    position:relative;
+    overflow:hidden;
+}
+
+.course-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:6px;
+    background:linear-gradient(90deg,#007BFF,#00C6FF);
+}
+
+.course-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 18px 35px rgba(0,0,0,.18);
+}
+
+.course-card h3{
+    color:#007BFF;
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.course-card p{
+    margin:12px 0;
+    color:#555;
+    font-size:16px;
+    line-height:1.6;
+}
+
+.course-card strong{
+    color:#222;
+}
+
+.course-card button{
+    margin-top:25px;
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:linear-gradient(135deg,#007BFF,#00C6FF);
+    color:#fff;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.course-card button:hover{
+    transform:scale(1.05);
+    box-shadow:0 8px 20px rgba(0,123,255,.35);
+}
